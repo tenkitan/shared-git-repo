@@ -33,3 +33,6 @@
 `git push -u origin main`
 3. 他PCにクローン後は  
 `git pull --ff-only` を毎回行ってから作業開始
+
+※現在は同じPC内のバックアップ用として次を設定済みです（必要なら上書きしてください）  
+`git remote set-url origin file:///C:/Users/owner/Desktop/GIT/shared-git-repo-bare`

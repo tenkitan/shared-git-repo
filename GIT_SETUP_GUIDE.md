@@ -16,10 +16,12 @@
 - push前に `git diff` と `git status` で最終確認
 
 ## 初回リモート接続（1回だけ）
-1. リモート追加（あなたのURLを1回だけ登録）
+1. リモート追加（まずはあなたのURLを1回だけ登録）
    - `git remote add origin <REMOTE_URL>`
 2. main をoriginに紐付けてpush
    - `git push -u origin main`
+3. 今回は初期として、PC内バックアップ先にも接続済み  
+   - `git remote set-url origin file:///C:/Users/owner/Desktop/GIT/shared-git-repo-bare`
 3. 以後は毎回
    - `git pull --ff-only`
    - 作業→コミット→`git push`

@@ -15,12 +15,21 @@
 - 切り替え前：`git pull`
 
 ## よく使うコマンド
+- `git remote add origin <REMOTE_URL>` でリモートを登録
 - `git status -sb`
 - `git add . && git commit -m "..."`
-- `git push`
-- `git pull`
+- `git push -u origin main` （初回）
+- `git pull --ff-only`
 - `git log --oneline --decorate -n 20`
 
 ## トラブル時の対処
 - コンフリクト発生時：差分を確認し、チーム方針に沿ってどちらかを優先
 - `main` へ直接pushしない運用にすると取り戻しやすい
+
+## 初回セットアップ（このフォルダでの完了手順）
+1. リモートを追加  
+`git remote add origin <REMOTE_URL>`
+2. `main` を追跡ブランチとしてpush  
+`git push -u origin main`
+3. 他PCにクローン後は  
+`git pull --ff-only` を毎回行ってから作業開始

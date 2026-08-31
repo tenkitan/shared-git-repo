@@ -15,6 +15,21 @@
 - 個別作業は `feat/機能名` / `fix/不具合名` のブランチで
 - push前に `git diff` と `git status` で最終確認
 
+## 初回リモート接続（1回だけ）
+1. リモート追加（あなたのURLを1回だけ登録）
+   - `git remote add origin <REMOTE_URL>`
+2. main をoriginに紐付けてpush
+   - `git push -u origin main`
+3. 以後は毎回
+   - `git pull --ff-only`
+   - 作業→コミット→`git push`
+
+## 他PCでの復元（重要）
+1. `git clone <REMOTE_URL>`
+2. `cd <cloneしたディレクトリ>`
+3. `git checkout main`
+4. `git pull --ff-only`
+
 ## 事前確認
 - 各PCで同じ改行設定とエディタ設定を使う（このリポジトリの `.editorconfig` が有効）
 - 機密情報は `.` 始まりファイルなどに入れない（`.env` はgitignore対象）

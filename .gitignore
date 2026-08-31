@@ -1,0 +1,16 @@
+# Basic shared dev environment defaults
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+node_modules/
+out/
+build/
+dist/
+.env
+.env.local
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
